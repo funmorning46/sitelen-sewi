@@ -1,2 +1,16 @@
-# sitelen-sewi
+# sitelen sewi
 A sitelen pona font in a tall streched out glyph style. This font is inspired by atelierAnchor's [Smiley Sans](https://github.com/atelier-anchor/smiley-sans). This font is not recommended and designed for small sizes as this font uses a display/decorative style.
+![sitelen sewi sample image](https://github.com/funmorning46/sitelen-sewi/blob/main/title.png)
+
+## Goals
+- [ ] Combined glyphs
+- [ ] Stacked glyphs
+- [ ] Auto cartouche
+- [ ] Tally cartouche
+- [ ] Finish ASCII character glyphs
+  - [ ] Uppercase Latin characters
+  - [ ] Numbers 0-9
+  - [ ] Punctuation
+- [ ] ASCII glyph variants
+### Less important ideas
+- [ ] Name glyphs
