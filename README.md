@@ -3,14 +3,15 @@ A sitelen pona font in a tall streched out glyph style. This font is inspired by
 ![sitelen sewi sample image](https://github.com/funmorning46/sitelen-sewi/blob/main/title.png)
 
 ## Goals
-- [ ] Combined glyphs
-- [ ] Stacked glyphs
-- [ ] Auto cartouche
-- [ ] Tally cartouche
+- [ ] ASCII glyph variants
 - [ ] Finish ASCII character glyphs
   - [ ] Uppercase Latin characters
   - [ ] Numbers 0-9
   - [ ] Punctuation
-- [ ] ASCII glyph variants
+- [ ] Auto cartouche
+- [ ] Tally cartouche
+### Harder goals
+- [ ] Combined glyphs
+- [ ] Stacked glyphs
 ### Less important ideas
 - [ ] Name glyphs
