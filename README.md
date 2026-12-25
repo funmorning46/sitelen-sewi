@@ -10,6 +10,13 @@ A sitelen pona font in a tall streched out glyph style. This font is inspired by
   - [ ] Punctuation
 - [ ] Auto cartouche
 - [ ] Tally cartouche
+- [ ] Revisions on the following glyphs:
+  - [ ] Numbers 1-5
+  - [ ] _jaki_
+  - [ ] _kijetesantakalu_
+  - [ ] _su_
+  - [ ] _misa_
+  - [ ] _puwa_
 ### Harder goals
 - [ ] Combined glyphs
 - [ ] Stacked glyphs
