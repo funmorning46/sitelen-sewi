@@ -4,14 +4,14 @@ A sitelen pona font in a tall streched out glyph style. This font is inspired by
 
 ## Goals
 - [ ] ASCII glyph variants
-- [ ] Finish ASCII character glyphs
-  - [ ] Uppercase Latin characters
-  - [ ] Numbers 0-9
-  - [ ] Punctuation
+- [x] ~~Finish ASCII character glyphs~~ *completed but needs revision as heights are not uniform*
+  - [x] ~~Uppercase Latin characters~~
+  - [x] ~~Numbers 0-9~~
+  - [x] ~~Punctuation~~
 - [ ] Auto cartouche
 - [ ] Tally cartouche
 - [ ] Revisions on the following glyphs:
-  - [ ] Numbers 1-5
+  - [x] Numbers 1-5
   - [ ] _jaki_
   - [ ] _kijetesantakalu_
   - [ ] _su_
